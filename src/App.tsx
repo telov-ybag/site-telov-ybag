@@ -8,6 +8,7 @@ import LogoProjetMusée from './../Images/LogoProjetMusée.png';
 import LogoRevEase from './../Images/LogoRevEase.png';
 import LogoVideoProjetPluri from './../Images/LogoVideoProjetPluri.png';
 import LogoVidGris from './../Images/LogoVidGris.png';
+import LogoGitHub from './../Images/GitHub_Lockup_White';
 
 
 type TabId = "profile" | "quests" | "inventory";
@@ -411,13 +412,21 @@ export default function App() {
     <main className="site-shell">
       <div className="atmosphere" aria-hidden="true" />
       <header className="topbar">
-        <a href="#" className="brand" aria-label="Retour à l’accueil">
+        <a href="#" className="brand" aria-label="Back to homepage">
           <span className="brand-sigil"><img src={GFlogo} alt="Logo" /></span>
           <span>
             Gabriel
             <small>Experiences Designer</small>
           </span>
         </a>
+
+        <a href="https://github.com/telov-ybag" className="github-link" aria-label="Link to my Github">
+          <span className="github-logo">
+            <img src={LogoGitHub} alt="GitHub:" />
+            Telov_ybag
+          </span>
+        </a>
+
         <div className="topbar-side">
           <span className="available">
             <i />
