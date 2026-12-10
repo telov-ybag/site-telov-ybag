@@ -75,9 +75,9 @@ const projects = [
   {
     id: "01",
     period: "Sept. 2026 - March 2027 (Upcoming)",
-    title: "Application to manage your own construction game collection",
+    title: "Click'it",
     type: "Mobile Application",
-    detail: "Manage your Lego collection, search for new models and build your own ones.",
+    detail: "Mobile application to manage your Lego collection, search for new models and build your own ones.",
     color: "from-[#56566b] to-[#19191f]",
     glyph: "LOGO",
     course:"M2: Multidisciplinary Project",
