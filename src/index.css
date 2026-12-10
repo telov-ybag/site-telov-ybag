@@ -118,12 +118,6 @@ a:focus-visible {
   
 }
 
-.github-link{
-  display: flex;
-  width: auto;
-  place-items: center;
-}
-
 .brand-sigil::first-letter {
   transform: rotate(-45deg);
 }
