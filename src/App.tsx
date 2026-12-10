@@ -420,14 +420,16 @@ export default function App() {
           </span>
         </a>
 
-
-        <div className="topbar-side">
-          <a href="https://github.com/telov-ybag" className="github-link" aria-label="Link to my Github">
+        <a href="https://github.com/telov-ybag" className="github-link" aria-label="Link to my Github">
             <span className="github-logo">
               <img src={LogoGitHub} alt="GitHub:"/>
               Telov_ybag
             </span>
-          </a>
+        </a>
+
+
+        <div className="topbar-side">
+          
           <span className="available">
             <i />
             Looking for an intership
