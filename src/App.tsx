@@ -224,12 +224,12 @@ function ProfileContent() {
           </div>
           <span className="level-mark">Niv. 06</span>
         </div>
-        <Skill name="Project Management" value={95} />
-        <Skill name="Game Design" value={90} />
-        <Skill name="UX/UI Design" value={85} />
-        <Skill name="Product Owner" value={80} />
-        <Skill name="AI Development" value={75} />
-        <Skill name="Data Scientist" value={70}/>
+        <Skill name="Project Management" value={80} />
+        <Skill name="Game Design" value={75} />
+        <Skill name="UX/UI Design" value={70} />
+        <Skill name="Product Owner" value={65} />
+        <Skill name="AI Development" value={60} />
+        <Skill name="Data Scientist" value={55}/>
         <div className="quote">
           <span>“</span>
           The cake is a lie.
@@ -469,7 +469,7 @@ export default function App() {
 
       <footer>
         <Ornament />
-        <p>Personal portfolio - Made with AI help (esthetic part)</p>
+        <p>Personal portfolio - Made with AI help</p>
         <Ornament />
       </footer>
     </main>
