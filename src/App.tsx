@@ -8,7 +8,7 @@ import LogoProjetMusée from './../Images/LogoProjetMusée.png';
 import LogoRevEase from './../Images/LogoRevEase.png';
 import LogoVideoProjetPluri from './../Images/LogoVideoProjetPluri.png';
 import LogoVidGris from './../Images/LogoVidGris.png';
-import LogoGitHub from './../Images/GitHub_Lockup_White';
+import LogoGitHub from './../Images/GitHub_Lockup_White.png';
 
 
 type TabId = "profile" | "quests" | "inventory";
