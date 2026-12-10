@@ -422,7 +422,7 @@ export default function App() {
 
         <a href="https://github.com/telov-ybag" className="github-link" aria-label="Link to my Github">
             <span className="github-logo">
-              <img src={LogoGitHub} alt="GitHub:" width="80" heigh="80"/>
+              <img src={LogoGitHub} alt="GitHub:" width="80"/>
               Telov_ybag
             </span>
         </a>
