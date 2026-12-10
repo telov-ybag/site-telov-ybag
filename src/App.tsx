@@ -75,9 +75,9 @@ const projects = [
   {
     id: "01",
     period: "Sept. 2026 - March 2027 (Upcoming)",
-    title: "Tool for designing board game construction plans",
+    title: "Application to manage your own construction game collection",
     type: "Mobile Application",
-    detail: "Application allowing users to obtain a construction plan and a list of required pieces from images.",
+    detail: "Manage your Lego collection, search for new models and build your own ones.",
     color: "from-[#56566b] to-[#19191f]",
     glyph: "LOGO",
     course:"M2: Multidisciplinary Project",
